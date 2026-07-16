@@ -11,14 +11,14 @@ class binaryExpressionTree : public binaryTreeType<std::string> {
 public:
     binaryExpressionTree() : binaryTreeType() {}
 
-    bool search(const std::string& searchItem) const override {
+    bool search(const std::string& /* searchItem */) const override {
         return false; 
     }
 
-    void insert(const std::string& insertItem) override {
+    void insert(const std::string& /* insertItem */) override {
     }
 
-    void deleteNode(const std::string& deleteItem) override {
+    void deleteNode(const std::string& /* deleteItem */) override {
     }
 
     void buildExpressionTree(const std::string& postfixExpr) {
