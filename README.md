@@ -1,5 +1,9 @@
-# Expression Tree Studio
+# Binary Expression Tree
 
-A postfix-expression parser and binary-tree evaluator in C++, now paired with an interactive browser visualizer. Enter Reverse Polish Notation such as `8 3 2 * + 4 -` to inspect the token stream, generated tree levels, and result.
+This program builds and evaluates binary expression trees from postfix expressions. The C++ version reads expressions from `RpnData.txt` and writes the answers to `Output.txt`.
 
-Open `index.html` for the visualizer. Build the original evaluator with CMake and run it beside `RpnData.txt`.
+The page in `index.html` can be used to enter an expression and see how the tree is arranged. For example:
+
+```text
+8 3 2 * + 4 -
+```
